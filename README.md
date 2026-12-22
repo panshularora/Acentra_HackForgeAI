@@ -4,7 +4,7 @@
 
 > **[Live dashboard → https://frontend-nine-rouge-53.vercel.app](https://frontend-nine-rouge-53.vercel.app)**
 >
-> Same-origin full stack (dashboard + API + live log generator + SNS): [https://clearance-attract-animated-associate.trycloudflare.com](https://clearance-attract-animated-associate.trycloudflare.com)
+> The hosted link is the dashboard only. Its backend tails a log file and streams over WebSockets, so it needs an always-on server and is not hosted right now. For live alerts, run the full stack: `docker build -t claimswatch . && docker run --rm -p 8000:8000 claimswatch`, then open http://localhost:8000.
 
 When a Medicaid eligibility service starts failing, the on-call engineer learns within seconds what is failing and where, before members are turned away at the pharmacy.
 
